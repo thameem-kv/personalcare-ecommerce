@@ -1,0 +1,66 @@
+.banner {
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("../assets/background.png")
+    no-repeat center/cover;
+  position: relative;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  text-align: center;
+  max-width: 600px;
+}
+
+.banner-content h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.banner-content p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.banner-content button {
+  background: linear-gradient(135deg, #00ff9d, #00c3ff);
+  color: #111;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.banner-content button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #00c3ff, #00ff9d);
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 768px) {
+  .banner-content h1 {
+    font-size: 1.8rem;
+  }
+  .banner-content p {
+    font-size: 1rem;
+  }
+}
